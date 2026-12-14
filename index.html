@@ -3,98 +3,184 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rafael Gastão | Portfólio Front-end</title>
-  <meta name="description" content="Portfólio de Rafael Gastão, desenvolvedor front-end com foco em HTML, CSS, JavaScript e React." />
-  <link rel="stylesheet" href="./css/style.css?v=2" />
+  <title>Rafael Gastão | Desenvolvedor Front-end</title>
+  <meta name="description" content="Portfólio de Rafael Gastão, desenvolvedor front-end com foco em HTML, CSS, JavaScript e React, com formação Full Stack." />
+  <meta name="author" content="Rafael Gastão" />
+  <meta name="theme-color" content="#111315" />
+  <link rel="canonical" href="https://rafagastao.github.io/Portfolio/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://rafagastao.github.io/Portfolio/" />
+  <meta property="og:title" content="Rafael Gastão | Desenvolvedor Front-end" />
+  <meta property="og:description" content="Projetos, stack e certificados de Rafael Gastão, desenvolvedor front-end." />
+  <meta property="og:image" content="https://rafagastao.github.io/Portfolio/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css?v=3" />
+  <script src="./js/main.js" defer></script>
 </head>
 <body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
   <header class="header" id="inicio">
-    <div class="container">
+    <div class="container header-conteudo">
       <a class="logo" href="#inicio">Rafael Gastão</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
       <nav aria-label="Navegação principal">
-        <ul class="menu">
+        <ul class="menu" id="menu-principal">
           <li><a href="#sobre">Quem sou</a></li>
           <li><a href="#stack">Stack</a></li>
-          <li><a href="#certificados">Certificados</a></li>
           <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#redes">Redes</a></li>
+          <li><a href="#certificados">Certificados</a></li>
+          <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <h1>Rafael Gastão<br />Desenvolvedor Front-end</h1>
+          <p class="secao-label">OLÁ, EU SOU</p>
+          <h1>Rafael Gastão<br />Desenvolvedor <span class="nowrap">Front-end</span></h1>
           <p class="hero-texto">
-            Construindo projetos práticos em HTML, CSS, JavaScript e React, com foco em interfaces
-            modernas, performance e código bem estruturado.
+            Construo interfaces modernas e responsivas com HTML, CSS, JavaScript e React,
+            com atenção a acessibilidade, performance e código bem organizado.
           </p>
           <div class="hero-acoes">
             <a class="btn btn-primario" href="#projetos">Ver projetos</a>
-            <a class="btn btn-secundario" href="#redes">Minhas redes</a>
+            <a class="btn btn-secundario" href="#contato">Entrar em contato</a>
           </div>
         </div>
-        <div class="hero-card" aria-hidden="true">
-          <img class="hero-card-foto" src="./img/rafael.jpeg" alt="Foto de Rafael Gastão" />
-          
+        <div class="hero-card">
+          <img class="hero-card-foto" src="./img/rafael.webp" alt="Foto de Rafael Gastão" width="600" height="800" fetchpriority="high" />
         </div>
       </div>
     </section>
 
-    <section class="secao" id="sobre" aria-label="Sobre mim">
+    <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
       <div class="container">
-        <h2>Quem sou</h2>
+        <p class="secao-label">SOBRE MIM</p>
+        <h2 id="titulo-sobre">Quem sou</h2>
         <p>
-          Tenho 21 anos e sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estudo  com desenvolvimento Full Stack, criando interfaces modernas e responsivas com React e SASS, além de desenvolver a lógica de aplicações e gerenciar bancos de dados com Python e MySQL.
-Gosto de desafios e de aprender novas tecnologias para resolver problemas do mundo real. Meu foco é sempre criar aplicações eficientes e bem estruturadas.
+          Tenho 21 anos e sou apaixonado por tecnologia e desenvolvimento de software. Concluí a formação
+          Full Stack da Vai na Web e hoje meu foco é o front-end: crio interfaces modernas e responsivas com
+          React e SASS. Também tenho base em back-end, desenvolvendo a lógica de aplicações e gerenciando
+          bancos de dados com Python e MySQL.
+        </p>
+        <p>
+          Gosto de desafios e de aprender novas tecnologias para resolver problemas do mundo real, sempre
+          buscando criar aplicações eficientes e bem estruturadas.
         </p>
       </div>
     </section>
 
-    <section class="secao" id="stack" aria-label="Stack técnico">
+    <section class="secao" id="stack" aria-labelledby="titulo-stack">
       <div class="container">
         <p class="secao-label">HABILIDADES</p>
-        <h2>Stack técnico</h2>
-        <div class="stack-layout">
-          <div class="stack-lista">
-              <article class="stack-item">
-              <h3>HTML & CSS</h3>
-            </article>
-            <article class="stack-item">
-              <h3>JavaScript</h3>
-            </article>
-            <article class="stack-item">
-              <h3>React</h3>
-            </article>
-            <article class="stack-item">
-              <h3>Git & GitHub</h3>
-            </article>
-            <article class="stack-item">
-              <h3>SASS</h3>
-            </article>
-            <article class="stack-item">
-              <h3>Python</h3>
-            </article>
-            <article class="stack-item">
-              <h3>MySQL</h3>
-            </article>
-          </div>
+        <h2 id="titulo-stack">Stack técnico</h2>
+        <ul class="stack-grid">
+          <li class="stack-item"><img src="./img/icones/html5.svg" alt="" width="40" height="40" loading="lazy" /><span>HTML</span></li>
+          <li class="stack-item"><img src="./img/icones/css3.svg" alt="" width="40" height="40" loading="lazy" /><span>CSS</span></li>
+          <li class="stack-item"><img src="./img/icones/javascript.svg" alt="" width="40" height="40" loading="lazy" /><span>JavaScript</span></li>
+          <li class="stack-item"><img src="./img/icones/react.svg" alt="" width="40" height="40" loading="lazy" /><span>React</span></li>
+          <li class="stack-item"><img src="./img/icones/sass.svg" alt="" width="40" height="40" loading="lazy" /><span>SASS</span></li>
+          <li class="stack-item"><img src="./img/icones/git.svg" alt="" width="40" height="40" loading="lazy" /><span>Git &amp; GitHub</span></li>
+          <li class="stack-item"><img src="./img/icones/python.svg" alt="" width="40" height="40" loading="lazy" /><span>Python</span></li>
+          <li class="stack-item"><img class="icone-claro" src="./img/icones/mysql.svg" alt="" width="40" height="40" loading="lazy" /><span>MySQL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <p class="secao-label">PROJETOS</p>
+        <h2 id="titulo-projetos">Trabalhos recentes</h2>
+        <p class="secao-desc">Projetos em que coloquei em prática o que aprendi, com foco em interfaces funcionais, responsivas e bem estruturadas.</p>
+
+        <div class="projetos-grid">
+          <article class="projeto-card">
+            <a class="projeto-imagem" href="https://github.com/RafaGastao/DesafioFinal" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="./img/projetos/biblioteca.webp" alt="" width="1400" height="518" loading="lazy" />
+            </a>
+            <div class="projeto-info">
+              <h3>Desafio Final — Biblioteca</h3>
+              <p>Projeto web desenvolvido como desafio final da Vai na Web, com interface responsiva, conteúdo bem organizado e navegação intuitiva.</p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="projeto-acoes">
+                <a class="btn btn-secundario" href="https://github.com/RafaGastao/DesafioFinal" target="_blank" rel="noopener noreferrer">Ver código<span class="sr-only"> do projeto Biblioteca (abre em nova aba)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto-card">
+            <a class="projeto-imagem" href="https://github.com/RafaGastao/Cemiterio" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="./img/projetos/cemiterio.webp" alt="" width="1400" height="517" loading="lazy" />
+            </a>
+            <div class="projeto-info">
+              <h3>Cemitério Online</h3>
+              <p>Sistema web para gestão de cemitérios, com foco em organização de informações e operações administrativas.</p>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="projeto-acoes">
+                <a class="btn btn-secundario" href="https://github.com/RafaGastao/Cemiterio" target="_blank" rel="noopener noreferrer">Ver código<span class="sr-only"> do projeto Cemitério Online (abre em nova aba)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto-card">
+            <a class="projeto-imagem" href="./img/projetos/bikcraft-inicio.webp" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="./img/projetos/bikcraft-inicio.webp" alt="" width="1000" height="370" loading="lazy" />
+            </a>
+            <div class="projeto-info">
+              <h3>Bikcraft</h3>
+              <p>Site responsivo de uma loja de bicicletas, com páginas de produtos, seguros e contato construídas com Flexbox, CSS Grid e JavaScript.</p>
+              <ul class="projeto-telas" aria-label="Outras telas do Bikcraft">
+                <li><a href="./img/projetos/bikcraft-bicicletas.webp" target="_blank" rel="noopener noreferrer"><img src="./img/projetos/bikcraft-bicicletas.webp" alt="Página de bicicletas (abre ampliada)" width="1000" height="341" loading="lazy" /></a></li>
+                <li><a href="./img/projetos/bikcraft-seguros.webp" target="_blank" rel="noopener noreferrer"><img src="./img/projetos/bikcraft-seguros.webp" alt="Página de seguros (abre ampliada)" width="1000" height="369" loading="lazy" /></a></li>
+                <li><a href="./img/projetos/bikcraft-contato.webp" target="_blank" rel="noopener noreferrer"><img src="./img/projetos/bikcraft-contato.webp" alt="Página de contato (abre ampliada)" width="1000" height="369" loading="lazy" /></a></li>
+              </ul>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>HTML</li>
+                <li>CSS Grid</li>
+                <li>Flexbox</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="projeto-acoes">
+                <a class="btn btn-secundario" href="https://github.com/RafaGastao/Projeto-Final_HTML_Origamid" target="_blank" rel="noopener noreferrer">Ver código<span class="sr-only"> do projeto Bikcraft (abre em nova aba)</span></a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="secao" id="certificados" aria-label="Certificados">
+    <section class="secao" id="certificados" aria-labelledby="titulo-certificados">
       <div class="container">
         <p class="secao-label">FORMAÇÃO</p>
-        <h2>Certificados</h2>
-        <p class="secao-desc">Cursos e certificações concluídos ao longo da minha trajetória.</p>
+        <h2 id="titulo-certificados">Certificados</h2>
+        <p class="secao-desc">Cursos e certificações concluídos ao longo da minha trajetória. Clique na imagem para abrir o PDF.</p>
         <div class="certificados-grid">
           <article class="cert-card">
-            <a class="cert-thumb cert-thumb-link" href="./img/Certificado de Conclusão - Rafael Gastão Trajano Carlos (1).pdf" target="_blank" rel="noopener noreferrer" aria-label="Abrir certificado Vai na Web em PDF">
-              <img src="./img/certificadoVaiNaWeb.png" alt="Miniatura do certificado Vai na Web" />
+            <a class="cert-thumb" href="./certificados/fullstack-vai-na-web.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="./img/certificados/vai-na-web.webp" alt="Abrir certificado Desenvolvedor FullStack da Vai na Web (PDF)" width="800" height="397" loading="lazy" />
             </a>
             <h3>Desenvolvedor(a) FullStack — Vai na Web</h3>
             <p>Formação concluída com 234h de carga horária.</p>
@@ -105,11 +191,11 @@ Gosto de desafios e de aprender novas tecnologias para resolver problemas do mun
           </article>
 
           <article class="cert-card">
-            <a class="cert-thumb cert-thumb-link" href="./img/Certificado Carreira em Cibersegurança - Rafael Gastão Trajano Carlos.pdf" target="_blank" rel="noopener noreferrer" aria-label="Abrir certificado de carreira em cibersegurança em PDF">
-              <img src="./img/certificadoCibersegurança.png" alt="Miniatura do certificado de carreira em cibersegurança" />
+            <a class="cert-thumb" href="./certificados/carreira-ciberseguranca.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="./img/certificados/ciberseguranca.webp" alt="Abrir certificado Carreira em Cibersegurança (PDF)" width="800" height="533" loading="lazy" />
             </a>
             <h3>Carreira em Cibersegurança</h3>
-            <p>Certificação de trilha focada em fundamentos e práticas de segurança.</p>
+            <p>Trilha focada em fundamentos e práticas de segurança.</p>
             <ul class="tags">
               <li>Cibersegurança</li>
               <li>Certificação</li>
@@ -117,92 +203,39 @@ Gosto de desafios e de aprender novas tecnologias para resolver problemas do mun
           </article>
 
           <article class="cert-card">
-            <a class="cert-thumb cert-thumb-link" href="./img/Certificado HTML e CSS para Iniciantes.pdf" target="_blank" rel="noopener noreferrer" aria-label="Abrir certificado HTML e CSS para iniciantes em PDF">
-              <img src="./img/certificadoHTMLeCSSparaIniciantes.png" alt="Miniatura do certificado HTML e CSS para iniciantes" />
+            <a class="cert-thumb" href="./certificados/html-css-iniciantes.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="./img/certificados/html-css.webp" alt="Abrir certificado HTML e CSS para Iniciantes da Origamid (PDF)" width="800" height="565" loading="lazy" />
             </a>
             <h3>HTML e CSS para Iniciantes</h3>
-            <p>Curso completo da Origamid, com 46 horas de estudo sobre estrutura, semântica e estilização de páginas web.</p>
+            <p>Curso da Origamid com 46 horas sobre estrutura, semântica e estilização de páginas web.</p>
             <ul class="tags">
               <li>Origamid</li>
-              <li>HTML</li>
-              <li>CSS</li>
               <li>2026</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
-
-    <section class="secao" id="projetos" aria-label="Projetos">
-      <div class="container">
-        <p class="secao-label">PROJETOS</p>
-        <h2>Trabalhos recentes</h2>
-        <p class="secao-desc">Projetos desenvolvidos para transformar conhecimentos em experiências web funcionais, responsivas e bem estruturadas. A seleção reúne interfaces, sistemas e páginas construídas com HTML, CSS, JavaScript e outras tecnologias do meu aprendizado.</p>
-
-        <div class="projetos-carousel" aria-label="Carrossel de projetos">
-          <button class="carousel-btn prev" type="button" aria-label="Projeto anterior">❮</button>
-          <div class="projetos-viewport">
-            <div class="projetos-track" id="projetosTrack">
-              <article class="projeto-slide">
-                <a class="projeto-imagem projeto-imagem-link" href="https://github.com/RafaGastao/DesafioFinal" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositório do projeto DesafioFinal no GitHub">
-                  <img src="./img/desafio biblioteca vai na web.png" alt="Preview do projeto Desafio Final" />
-                </a>
-                <div class="projeto-info">
-                  <h3>Desafio Final — Biblioteca</h3>
-                  <p>Projeto web desenvolvido como desafio final, com foco em interface responsiva, organização de conteúdo e navegação intuitiva para uma experiência de uso clara e agradável.</p>
-                  <a class="btn btn-secundario projeto-link-codigo" href="https://github.com/RafaGastao/DesafioFinal" target="_blank" rel="noopener noreferrer">Ver código</a>
-                </div>
-              </article>
-
-              <article class="projeto-slide">
-                <a class="projeto-imagem projeto-imagem-link" href="https://github.com/RafaGastao/Cemiterio" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositório do projeto Cemitério no GitHub">
-                  <img src="./img/cemiterio.png" alt="Preview do projeto Cemitério Online" />
-                </a>
-                <div class="projeto-info">
-                  <h3>Cemitério Online</h3>
-                  <p>Sistema web para gestão de cemitérios, com foco em organização de informações e operações administrativas.</p>
-                  <a class="btn btn-secundario projeto-link-codigo" href="https://github.com/RafaGastao/Cemiterio" target="_blank" rel="noopener noreferrer">Ver código</a>
-                </div>
-              </article>
-
-              <article class="projeto-slide">
-                <div class="projeto-galeria-bikcraft" aria-label="Galeria de telas do projeto Bikcraft">
-                  <a href="./img/telaInicialBikecraft.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir tela inicial do Bikcraft ampliada">
-                    <img src="./img/telaInicialBikecraft.png" alt="Tela inicial do projeto Bikcraft" />
-                  </a>
-                  <a href="./img/bicicletas.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir página de bicicletas do Bikcraft ampliada">
-                    <img src="./img/bicicletas.png" alt="Página de bicicletas do projeto Bikcraft" />
-                  </a>
-                  <a href="./img/seguros.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir página de seguros do Bikcraft ampliada">
-                    <img src="./img/seguros.png" alt="Página de seguros do projeto Bikcraft" />
-                  </a>
-                  <a href="./img/contato.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir página de contato do Bikcraft ampliada">
-                    <img src="./img/contato.png" alt="Página de contato do projeto Bikcraft" />
-                  </a>
-                </div>
-                <div class="projeto-info">
-                  <h3>Bikcraft</h3>
-                  <p>Landing page responsiva desenvolvida com HTML, CSS e JavaScript, utilizando Flexbox, CSS Grid e organização de componentes para criar as páginas de produtos, seguros e contato.</p>
-                  <a class="btn btn-secundario projeto-link-codigo" href="https://github.com/RafaGastao/Projeto-Final_HTML_Origamid" target="_blank" rel="noopener noreferrer">Ver código</a>
-                </div>
-              </article>
-            </div>
-          </div>
-          <button class="carousel-btn next" type="button" aria-label="Próximo projeto">❯</button>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <script src="./js/main.js"></script>
-
-  <footer class="footer" id="redes" aria-label="Redes sociais">
+  <footer class="footer" id="contato">
     <div class="container">
-      <h2>Redes sociais</h2>
-      <p>Me encontre nas plataformas abaixo:</p>
+      <p class="secao-label">CONTATO</p>
+      <h2>Vamos conversar?</h2>
+      <p>Estou aberto a oportunidades de estágio e vagas júnior. Me encontre nas plataformas abaixo:</p>
       <ul class="contato-lista">
-        <li><a href="https://github.com/RafaGastao?tab=repositories" target="_blank" rel="noopener noreferrer">https://github.com/RafaGastao?tab=repositories</a></li>
-        <li><a href="https://www.linkedin.com/in/rafael-gast%C3%A3o-504024272/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/rafael-gast%C3%A3o-504024272/</a></li>
+        <li>
+          <a class="btn btn-secundario contato-link" href="https://www.linkedin.com/in/rafael-gast%C3%A3o-504024272/" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a class="btn btn-secundario contato-link" href="https://github.com/RafaGastao" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></svg>
+            GitHub
+          </a>
+        </li>
       </ul>
       <small>© 2026 Rafael Gastão. Todos os direitos reservados.</small>
     </div>

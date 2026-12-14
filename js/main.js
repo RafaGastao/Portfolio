@@ -1,53 +1,28 @@
 (function () {
-  const track = document.getElementById("projetosTrack");
-  if (!track) return;
+  const botao = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".header nav");
+  if (!botao || !nav) return;
 
-  const slides = track.querySelectorAll(".projeto-slide");
-  const prevButton = document.querySelector(".carousel-btn.prev");
-  const nextButton = document.querySelector(".carousel-btn.next");
-  const carousel = document.querySelector(".projetos-carousel");
-
-  let index = 0;
-  const total = slides.length;
-  let autoPlayId;
-
-  function goTo(newIndex) {
-    index = (newIndex + total) % total;
-    track.style.transform = `translateX(-${index * 100}%)`;
+  function fecharMenu() {
+    nav.classList.remove("aberto");
+    botao.setAttribute("aria-expanded", "false");
+    botao.setAttribute("aria-label", "Abrir menu");
   }
 
-  function stopAutoPlay() {
-    if (autoPlayId) {
-      clearInterval(autoPlayId);
+  botao.addEventListener("click", function () {
+    const aberto = nav.classList.toggle("aberto");
+    botao.setAttribute("aria-expanded", String(aberto));
+    botao.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+  });
+
+  nav.addEventListener("click", function (evento) {
+    if (evento.target.closest("a")) fecharMenu();
+  });
+
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape" && nav.classList.contains("aberto")) {
+      fecharMenu();
+      botao.focus();
     }
-  }
-
-  function startAutoPlay() {
-    stopAutoPlay();
-    autoPlayId = setInterval(function () {
-      goTo(index + 1);
-    }, 4500);
-  }
-
-  if (prevButton) {
-    prevButton.addEventListener("click", function () {
-      goTo(index - 1);
-      startAutoPlay();
-    });
-  }
-
-  if (nextButton) {
-    nextButton.addEventListener("click", function () {
-      goTo(index + 1);
-      startAutoPlay();
-    });
-  }
-
-  if (carousel) {
-    carousel.addEventListener("mouseenter", stopAutoPlay);
-    carousel.addEventListener("mouseleave", startAutoPlay);
-  }
-
-  goTo(0);
-  startAutoPlay();
+  });
 })();

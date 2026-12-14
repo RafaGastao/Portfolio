@@ -431,6 +431,33 @@ h1 {
   flex-wrap: wrap;
 }
 
+.projeto-destaque {
+  grid-column: 1 / -1;
+  flex-direction: row;
+}
+
+.projeto-destaque .projeto-imagem {
+  flex: 1.2;
+  aspect-ratio: auto;
+  min-height: 100%;
+  border-bottom: 0;
+  border-right: 1px solid var(--border);
+}
+
+.projeto-destaque .projeto-info {
+  flex: 1;
+  padding: 20px;
+}
+
+.projeto-selo {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6ee7b7;
+}
+
 /* Certificados */
 
 .certificados-grid {
@@ -523,6 +550,18 @@ small {
   .projetos-grid,
   .certificados-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .projeto-destaque {
+    flex-direction: column;
+  }
+
+  .projeto-destaque .projeto-imagem {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
   }
 }
 

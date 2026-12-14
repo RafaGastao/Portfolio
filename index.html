@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/style.css?v=5" />
+  <link rel="stylesheet" href="./css/style.css?v=7" />
   <script src="./js/main.js" defer></script>
 </head>
 <body>
@@ -108,7 +108,16 @@
         <h2 id="titulo-projetos">Trabalhos recentes</h2>
         <p class="secao-desc">Projetos em que coloquei em prática o que aprendi, com foco em interfaces funcionais, responsivas e bem estruturadas.</p>
 
-        <div class="projetos-grid">
+        <div class="carrossel-controles">
+          <button class="carrossel-btn" type="button" data-direcao="-1" aria-controls="lista-projetos" aria-label="Projetos anteriores">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="carrossel-btn" type="button" data-direcao="1" aria-controls="lista-projetos" aria-label="Próximos projetos">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <div class="projetos-grid" id="lista-projetos" role="region" aria-label="Lista de projetos, role para o lado para ver mais" tabindex="0">
           <article class="projeto-card">
             <a class="projeto-imagem" href="https://conectasaude-fhg0.onrender.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
               <img src="./img/projetos/conectasaude-inicio.webp" alt="" width="1080" height="608" loading="lazy" />

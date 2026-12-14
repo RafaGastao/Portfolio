@@ -499,7 +499,7 @@ h1 {
   margin-bottom: 28px;
 }
 
-.footer .contato-link {
+.footer .btn-secundario.contato-link {
   background: var(--bg);
 }
 

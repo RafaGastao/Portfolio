@@ -44,5 +44,6 @@ cd Portfolio
 
 ## Contato
 
+- E-mail: dev.rafaelgastao@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/rafael-gast%C3%A3o-504024272/)
 - [GitHub](https://github.com/RafaGastao)
